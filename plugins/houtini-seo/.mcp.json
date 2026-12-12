@@ -2,20 +2,13 @@
   "mcpServers": {
     "seo-audit-console": {
       "command": "npx",
-      "args": ["-y", "@houtini/seo-audit-console@1.1.1"],
+      "args": ["-y", "@houtini/seo-audit-console@1.1.2"],
       "env": {
-        "GOOGLE_APPLICATION_CREDENTIALS": "${user_config.google_credentials_file}",
-        "DATAFORSEO_USERNAME": "${user_config.dataforseo_username}",
-        "DATAFORSEO_PASSWORD": "${user_config.dataforseo_password}",
-        "MAJESTIC_API_KEY": "${user_config.majestic_api_key}",
-        "CRUX_API_KEY": "${user_config.crux_api_key}"
-      }
-    },
-    "google-knowledge-graph": {
-      "command": "npx",
-      "args": ["-y", "@houtini/google-knowledge-graph-mcp@1.0.10"],
-      "env": {
-        "GOOGLE_KNOWLEDGE_GRAPH_API_KEY": "${user_config.knowledge_graph_api_key}"
+        "CLAUDE_PLUGIN_OPTION_GOOGLE_CREDENTIALS_FILE": "${user_config.google_credentials_file}",
+        "CLAUDE_PLUGIN_OPTION_DATAFORSEO_USERNAME": "${user_config.dataforseo_username}",
+        "CLAUDE_PLUGIN_OPTION_DATAFORSEO_PASSWORD": "${user_config.dataforseo_password}",
+        "CLAUDE_PLUGIN_OPTION_MAJESTIC_API_KEY": "${user_config.majestic_api_key}",
+        "CLAUDE_PLUGIN_OPTION_CRUX_API_KEY": "${user_config.crux_api_key}"
       }
     }
   }

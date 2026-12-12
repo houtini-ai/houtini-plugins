@@ -1,8 +1,8 @@
 {
   "name": "houtini-seo",
   "displayName": "Houtini SEO Audit Console",
-  "version": "1.1.1",
-  "description": "Technical SEO audits in Claude Code: Google Search Console history, a first-party crawl, URL Inspection and optional DataForSEO, Majestic and CrUX data joined in one local SQLite database. 158 checks ranked by recoverable clicks, plus entity lookups against Google's Knowledge Graph.",
+  "version": "1.1.2",
+  "description": "Technical SEO in Claude Code, worked from your own data: Google Search Console history, a first-party crawl, URL Inspection and optional DataForSEO, Majestic and CrUX, joined in one local database. Skills for a prioritised audit, traffic-drop diagnosis, striking-distance rewrites and link-equity recovery.",
   "author": {
     "name": "Houtini Ltd",
     "url": "https://houtini.com"
@@ -13,7 +13,16 @@
   "supportUrl": "https://houtini.com/contact",
   "privacyPolicyUrl": "https://houtini.com/privacy-policy",
   "license": "Apache-2.0",
-  "keywords": ["seo", "technical-seo", "google-search-console", "site-audit", "crawler", "dataforseo", "core-web-vitals", "knowledge-graph"],
+  "keywords": [
+    "seo",
+    "technical-seo",
+    "google-search-console",
+    "site-audit",
+    "crawler",
+    "dataforseo",
+    "core-web-vitals",
+    "traffic-drop"
+  ],
   "userConfig": {
     "google_credentials_file": {
       "type": "file",
@@ -43,12 +52,18 @@
       "title": "Chrome UX Report API key (optional)",
       "description": "A Google Cloud API key with the CrUX API enabled, for field Core Web Vitals.",
       "sensitive": true
-    },
-    "knowledge_graph_api_key": {
-      "type": "string",
-      "title": "Google Knowledge Graph API key (optional)",
-      "description": "A Google Cloud API key with the Knowledge Graph Search API enabled. The API is free; leave empty to skip entity lookups.",
-      "sensitive": true
     }
+  },
+  "icon": "./.claude-plugin/icon.png",
+  "network": {
+    "hosts": [
+      "*.googleapis.com",
+      "api.dataforseo.com",
+      "api.majestic.com",
+      "www.wikidata.org",
+      "huggingface.co",
+      "*.huggingface.co",
+      "*.hf.co"
+    ]
   }
 }
