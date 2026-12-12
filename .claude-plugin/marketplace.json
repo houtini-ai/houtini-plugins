@@ -1,6 +1,6 @@
 {
   "name": "houtini",
-  "description": "Houtini's Claude plugins: SEO audits from Search Console and crawl data, local-LLM delegation, and Gemini media tools.",
+  "description": "Houtini's Claude plugins: technical SEO audits from Search Console, crawl and DataForSEO data.",
   "owner": {
     "name": "Houtini Ltd",
     "url": "https://houtini.com"
@@ -10,16 +10,6 @@
       "name": "houtini-seo",
       "source": "./plugins/houtini-seo",
       "description": "Technical SEO audits in Claude: Search Console history, a site crawl and DataForSEO joined in one local database, 158 checks ranked by recoverable clicks."
-    },
-    {
-      "name": "houtini-lm",
-      "source": "./plugins/houtini-lm",
-      "description": "Hand bulk work from Claude to a local or cheap model (LM Studio, vLLM, Ollama, OpenRouter) and keep Claude for judgement."
-    },
-    {
-      "name": "houtini-gemini",
-      "source": "./plugins/houtini-gemini",
-      "description": "Gemini image, video, SVG, grounded search and deep research as tools in Claude Code."
     }
   ]
 }
