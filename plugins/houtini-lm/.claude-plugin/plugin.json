@@ -1,0 +1,41 @@
+{
+  "name": "houtini-lm",
+  "displayName": "Houtini LM: delegate to local models",
+  "version": "3.3.4",
+  "description": "Let Claude hand bounded, bulky work (boilerplate, conversions, first-pass reviews, embeddings) to a local model in LM Studio, vLLM or Ollama, or to any OpenAI-compatible endpoint such as OpenRouter, and keep Claude's tokens for judgement.",
+  "author": {
+    "name": "Houtini Ltd",
+    "url": "https://houtini.com"
+  },
+  "homepage": "https://github.com/houtini-ai/houtini-lm",
+  "repository": "https://github.com/houtini-ai/houtini-lm",
+  "documentationUrl": "https://github.com/houtini-ai/houtini-lm#readme",
+  "supportUrl": "https://github.com/houtini-ai/houtini-lm/issues",
+  "privacyPolicyUrl": "https://houtini.com/privacy-policy",
+  "license": "Apache-2.0",
+  "keywords": ["local-llm", "lm-studio", "ollama", "vllm", "openrouter", "token-saving", "delegation", "embeddings"],
+  "userConfig": {
+    "endpoint_url": {
+      "type": "string",
+      "title": "Model endpoint URL",
+      "description": "Base URL of an OpenAI-compatible server. LM Studio's default is http://localhost:1234.",
+      "default": "http://localhost:1234"
+    },
+    "model": {
+      "type": "string",
+      "title": "Model to pin (optional)",
+      "description": "Model id to use. Leave empty to use the first model the endpoint serves."
+    },
+    "provider": {
+      "type": "string",
+      "title": "Provider hint (optional)",
+      "description": "Set to openrouter or litellm when the endpoint is one of those; leave empty for LM Studio, vLLM or Ollama."
+    },
+    "api_key": {
+      "type": "string",
+      "title": "API key (optional)",
+      "description": "Only for endpoints that need one, such as OpenRouter or a password-protected server.",
+      "sensitive": true
+    }
+  }
+}

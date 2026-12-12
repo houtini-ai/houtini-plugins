@@ -1,0 +1,54 @@
+{
+  "name": "houtini-seo",
+  "displayName": "Houtini SEO Audit Console",
+  "version": "1.1.1",
+  "description": "Technical SEO audits in Claude Code: Google Search Console history, a first-party crawl, URL Inspection and optional DataForSEO, Majestic and CrUX data joined in one local SQLite database. 158 checks ranked by recoverable clicks, plus entity lookups against Google's Knowledge Graph.",
+  "author": {
+    "name": "Houtini Ltd",
+    "url": "https://houtini.com"
+  },
+  "homepage": "https://github.com/houtini-ai/seo-audit",
+  "repository": "https://github.com/houtini-ai/seo-audit",
+  "documentationUrl": "https://github.com/houtini-ai/seo-audit#readme",
+  "supportUrl": "https://houtini.com/contact",
+  "privacyPolicyUrl": "https://houtini.com/privacy-policy",
+  "license": "Apache-2.0",
+  "keywords": ["seo", "technical-seo", "google-search-console", "site-audit", "crawler", "dataforseo", "core-web-vitals", "knowledge-graph"],
+  "userConfig": {
+    "google_credentials_file": {
+      "type": "file",
+      "title": "Google service account key (JSON)",
+      "description": "Path to a Google Cloud service account JSON key that has access to your Search Console properties. Stays on your machine.",
+      "required": true
+    },
+    "dataforseo_username": {
+      "type": "string",
+      "title": "DataForSEO login (optional)",
+      "description": "Only needed for SERP, keyword and backlink tools. Leave empty to skip; those tools then explain how to add it."
+    },
+    "dataforseo_password": {
+      "type": "string",
+      "title": "DataForSEO API password (optional)",
+      "description": "The API password from your DataForSEO dashboard, not your account password.",
+      "sensitive": true
+    },
+    "majestic_api_key": {
+      "type": "string",
+      "title": "Majestic API key (optional)",
+      "description": "Adds Trust Flow and Topical Trust Flow to backlink data.",
+      "sensitive": true
+    },
+    "crux_api_key": {
+      "type": "string",
+      "title": "Chrome UX Report API key (optional)",
+      "description": "A Google Cloud API key with the CrUX API enabled, for field Core Web Vitals.",
+      "sensitive": true
+    },
+    "knowledge_graph_api_key": {
+      "type": "string",
+      "title": "Google Knowledge Graph API key (optional)",
+      "description": "A Google Cloud API key with the Knowledge Graph Search API enabled. The API is free; leave empty to skip entity lookups.",
+      "sensitive": true
+    }
+  }
+}
