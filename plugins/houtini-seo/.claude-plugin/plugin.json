@@ -54,16 +54,5 @@
       "sensitive": true
     }
   },
-  "icon": "./.claude-plugin/icon.png",
-  "network": {
-    "hosts": [
-      "*.googleapis.com",
-      "api.dataforseo.com",
-      "api.majestic.com",
-      "www.wikidata.org",
-      "huggingface.co",
-      "*.huggingface.co",
-      "*.hf.co"
-    ]
-  }
+  "icon": "./.claude-plugin/icon.png"
 }
