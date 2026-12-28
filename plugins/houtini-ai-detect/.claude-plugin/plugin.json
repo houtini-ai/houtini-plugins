@@ -1,0 +1,25 @@
+{
+  "name": "houtini-ai-detect",
+  "displayName": "Houtini AI Detect",
+  "version": "2.1.0",
+  "description": "Checks writing for AI authorship on your own machine. Open detector models score a draft, file or web page as a whole and sentence by sentence, name the patterns behind each flag, and open a local dashboard. Your text is never uploaded, and scores are reported as evidence, not proof.",
+  "author": {
+    "name": "Houtini Ltd",
+    "url": "https://houtini.com"
+  },
+  "homepage": "https://github.com/houtini-ai/ai-detect",
+  "repository": "https://github.com/houtini-ai/ai-detect",
+  "documentationUrl": "https://github.com/houtini-ai/ai-detect#readme",
+  "supportUrl": "https://houtini.com/contact",
+  "privacyPolicyUrl": "https://houtini.com/privacy-policy",
+  "license": "MIT",
+  "keywords": [
+    "ai-detection",
+    "ai-text-detector",
+    "writing",
+    "editing",
+    "local",
+    "privacy"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}

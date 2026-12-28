@@ -1,6 +1,6 @@
 {
   "name": "houtini",
-  "description": "Houtini's Claude plugins: technical SEO audits from Search Console, crawl and DataForSEO data.",
+  "description": "Houtini's Claude plugins: technical SEO audits from your own search data, and AI-writing checks that run on your own machine.",
   "owner": {
     "name": "Houtini Ltd",
     "url": "https://houtini.com"
@@ -10,6 +10,11 @@
       "name": "houtini-seo",
       "source": "./plugins/houtini-seo",
       "description": "Technical SEO audits in Claude: Search Console history, a site crawl and DataForSEO joined in one local database, 195 checks ranked by recoverable clicks."
+    },
+    {
+      "name": "houtini-ai-detect",
+      "source": "./plugins/houtini-ai-detect",
+      "description": "Checks drafts, files and web pages for AI authorship with open detector models that run on your own machine."
     }
   ]
 }

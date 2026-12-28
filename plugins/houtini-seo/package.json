@@ -1,0 +1,10 @@
+{
+  "name": "houtini-seo-plugin",
+  "version": "1.4.1",
+  "description": "Pins the SEO Audit Console MCP server that the houtini-seo Claude plugin starts.",
+  "private": true,
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@houtini/seo-audit-console": "1.4.1"
+  }
+}
