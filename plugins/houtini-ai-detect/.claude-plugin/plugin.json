@@ -1,7 +1,7 @@
 {
   "name": "houtini-ai-detect",
   "displayName": "Houtini AI Detect",
-  "version": "2.1.1",
+  "version": "2.1.2",
   "description": "Checks writing for AI authorship on your own machine. Open detector models score a draft, file or web page as a whole and sentence by sentence, name the patterns behind each flag, and open a local dashboard. Your text is never uploaded, and scores are reported as evidence, not proof.",
   "author": {
     "name": "Houtini Ltd",
