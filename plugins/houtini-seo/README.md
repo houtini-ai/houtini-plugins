@@ -27,6 +27,22 @@ In Claude Code (v2.1.275 or later):
 
 Claude Code asks for these values when you enable the plugin. Sensitive values are kept in its credential store. The server runs in Claude Code, and in Cowork on your own machine. It doesn't run in claude.ai chat, where the skills explain what's needed instead of guessing.
 
+### Optional: the text-model add-on
+
+Passage scoring, duplicate detection, drafting briefs, and the Research reports that compare what your pages say use small text models on your own computer. The package that runs them is about 470 MB, so it isn't part of the install. Add it once, on a Mac or Linux:
+
+```
+npm install --prefix ~/.seo-audit-console/model @huggingface/transformers@4.3.1
+```
+
+On Windows, in PowerShell:
+
+```
+npm install --prefix "$HOME\.seo-audit-console\model" @huggingface/transformers@4.3.1
+```
+
+Everything else works without it. Of the four skills, only **striking-distance-content** uses it.
+
 ## What it sends, and where
 
 - **Google**: the Search Console API, URL Inspection API and Chrome UX Report API, with your own credentials. Some Research reports in the dashboard also use Google Analytics, Merchant Center, PageSpeed Insights or Gemini, only when you have set them up and run that report.
@@ -35,7 +51,7 @@ Claude Code asks for these values when you enable the plugin. Sensitive values a
 - **Other websites**: some reports read public pages, such as a competitor's page or an article that mentions you.
 - **Bing and Google notices**: telling Bing about changed pages (IndexNow) or Google about job listings happens only when you press the button for it.
 - **DataForSEO and Majestic**: only when you have added their keys and run one of their tools. These calls are billed to your accounts, and the skills ask before making them.
-- **Hugging Face**: a one-time download of two small local models (about 25 MB each) for passage scoring and duplicate detection. The models then run on your machine.
+- **Hugging Face**: a one-time download of two small local models (about 25 MB each) for passage scoring and duplicate detection, only if you have installed the add-on above. The models then run on your machine.
 - **Nothing goes to Houtini.** Your data stays in a local SQLite file (`data_location` shows where). A local dashboard is served on 127.0.0.1.
 
 ## Licence

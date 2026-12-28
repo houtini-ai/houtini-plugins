@@ -9,6 +9,8 @@ The fastest content wins come from demand Google is already showing the site: qu
 
 **If the SEO Audit Console tools aren't in this session**, say so. Don't invent "striking-distance" keywords from general knowledge.
 
+**The text-model add-on is optional.** `score_passages`, `find_duplicates` and `draft_content` need a separate package of about 470 MB. When it's missing, the tool returns the install command for the user's computer. Give the user that command and the size, and let them decide; don't install it yourself unless they say yes. Without it, carry on: read the ranking page's `body_chunks` with `query_data`, use `body-missing-top-query` for step 2, and say that passages were not scored.
+
 ## Order of work
 
 1. **Check for cannibalisation before writing anything.** Run `query_audit` on `keyword-cannibalisation`. For each query, compare the competing pages' body sections. Heavy overlap means consolidate: 301 the weaker page, using `fix_finding`. Light overlap means differentiate the titles and H1s and link the pages to each other with distinct anchors. Writing more copy into a cannibalised query makes it worse.
