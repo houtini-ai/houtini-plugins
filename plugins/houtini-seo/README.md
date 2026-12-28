@@ -1,6 +1,6 @@
 # Houtini SEO Audit Console for Claude
 
-Technical SEO worked from your own data, not from guesses. This plugin starts **SEO Audit Console**, a local MCP server. It pulls your Google Search Console history, crawls your site, checks URLs with Google's URL Inspection API, and keeps it all in one SQLite database on your machine, joined on a normalised URL. It runs 158 checks and ranks each finding by the clicks it is costing you, divided by the effort to fix it.
+Technical SEO worked from your own data, not from guesses. This plugin starts **SEO Audit Console**, a local MCP server. It pulls your Google Search Console history, crawls your site, checks URLs with Google's URL Inspection API, and keeps it all in one SQLite database on your machine, joined on a normalised URL. It runs 195 checks and ranks each finding by the clicks it is costing you, divided by the effort to fix it.
 
 Four skills teach Claude SEO practice that depends on that joined data:
 
@@ -23,15 +23,17 @@ In Claude Code (v2.1.275 or later):
 
 - A Google Cloud service account JSON key that is a user on your Search Console property (required).
 - Optional: DataForSEO API credentials (SERP, keyword and backlink data), a Majestic key (Trust Flow), and a Chrome UX Report API key (field Core Web Vitals). Each optional tool explains what it needs when its key is missing.
-- Node.js 20 or later. The server runs with `npx`, pinned to an exact version.
+- Node.js 22.12 or later. The server runs with `npx`, pinned to an exact version.
 
 Claude Code asks for these values when you enable the plugin. Sensitive values are kept in its credential store. The server runs in Claude Code, and in Cowork on your own machine. It doesn't run in claude.ai chat, where the skills explain what's needed instead of guessing.
 
 ## What it sends, and where
 
-- **Google**: the Search Console API, URL Inspection API and Chrome UX Report API, with your own credentials.
+- **Google**: the Search Console API, URL Inspection API and Chrome UX Report API, with your own credentials. Some Research reports in the dashboard also use Google Analytics, Merchant Center, PageSpeed Insights or Gemini, only when you have set them up and run that report.
 - **Your own site**: the crawler fetches your pages and checks your outbound links, as any crawler does. It respects robots.txt.
-- **Wikidata**: only when you run entity resolution (public API).
+- **Public sources**: Wikidata, Wikipedia, Google News, Google's search status page, GDELT, Apple Podcasts, the Internet Archive, Nager.Date (public holidays) and the UK's Office for National Statistics, only when you run a tool or report that uses them. They get the topic, site address or country you asked about, never your Search Console figures. Settings in the dashboard lists each one and can turn it off. The server log report also reads the crawler address lists that AI companies publish.
+- **Other websites**: some reports read public pages, such as a competitor's page or an article that mentions you.
+- **Bing and Google notices**: telling Bing about changed pages (IndexNow) or Google about job listings happens only when you press the button for it.
 - **DataForSEO and Majestic**: only when you have added their keys and run one of their tools. These calls are billed to your accounts, and the skills ask before making them.
 - **Hugging Face**: a one-time download of two small local models (about 25 MB each) for passage scoring and duplicate detection. The models then run on your machine.
 - **Nothing goes to Houtini.** Your data stays in a local SQLite file (`data_location` shows where). A local dashboard is served on 127.0.0.1.

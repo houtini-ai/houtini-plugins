@@ -9,7 +9,7 @@
     {
       "name": "houtini-seo",
       "source": "./plugins/houtini-seo",
-      "description": "Technical SEO audits in Claude: Search Console history, a site crawl and DataForSEO joined in one local database, 158 checks ranked by recoverable clicks."
+      "description": "Technical SEO audits in Claude: Search Console history, a site crawl and DataForSEO joined in one local database, 195 checks ranked by recoverable clicks."
     }
   ]
 }
