@@ -2,7 +2,7 @@
   "mcpServers": {
     "ai-detect": {
       "command": "npx",
-      "args": ["-y", "--package", "@houtini/ai-detect@2.1.0", "ai-detect-mcp"]
+      "args": ["-y", "--package", "@houtini/ai-detect@2.1.1", "ai-detect-mcp"]
     }
   }
 }

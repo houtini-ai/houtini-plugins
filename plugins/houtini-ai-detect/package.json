@@ -1,10 +1,10 @@
 {
   "name": "houtini-ai-detect-plugin",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "Pins the ai-detect MCP server that the houtini-ai-detect Claude plugin starts.",
   "private": true,
   "license": "MIT",
   "dependencies": {
-    "@houtini/ai-detect": "2.1.0"
+    "@houtini/ai-detect": "2.1.1"
   }
 }

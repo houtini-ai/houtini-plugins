@@ -25,7 +25,7 @@ No account and no API key.
 **The first start takes about a minute** while `uv` installs PyTorch, so Claude Code may report the server as slow or failed to connect the first time. To do that step beforehand, run this once in a terminal, then restart Claude Code:
 
 ```
-npx -y --package @houtini/ai-detect@2.1.0 ai-detect --version
+npx -y --package @houtini/ai-detect@2.1.1 ai-detect --version
 ```
 
 Run on Windows 11, Debian 12 and Ubuntu 24.04. Not tried on macOS; Intel Macs can't install it because there is no recent enough PyTorch build.
