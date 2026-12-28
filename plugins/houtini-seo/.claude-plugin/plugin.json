@@ -52,6 +52,17 @@
       "title": "Chrome UX Report API key (optional)",
       "description": "A Google Cloud API key with the CrUX API enabled, for field Core Web Vitals.",
       "sensitive": true
+    },
+    "gemini_api_key": {
+      "type": "string",
+      "title": "Gemini API key (optional)",
+      "description": "Checks facts on your pages against the sources they link to, when you run that report. Billed by Google; on its free tier, Google may use what is sent. Only text from public pages is sent.",
+      "sensitive": true
+    },
+    "merchant_credentials_file": {
+      "type": "file",
+      "title": "Merchant Center key file (JSON, optional)",
+      "description": "Only needed when Merchant Center should use a different service account key from Search Console. Leave empty to use the Search Console one. Stays on your machine."
     }
   },
   "icon": "./.claude-plugin/icon.png"

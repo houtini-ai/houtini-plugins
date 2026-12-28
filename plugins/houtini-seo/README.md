@@ -22,7 +22,7 @@ In Claude Code (v2.1.275 or later):
 ## What you need
 
 - A Google Cloud service account JSON key that is a user on your Search Console property (required).
-- Optional: DataForSEO API credentials (SERP, keyword and backlink data), a Majestic key (Trust Flow), and a Chrome UX Report API key (field Core Web Vitals). Each optional tool explains what it needs when its key is missing.
+- Optional: DataForSEO API credentials (SERP, keyword and backlink data), a Majestic key (Trust Flow), a Chrome UX Report API key (field Core Web Vitals), and a Gemini API key (checks facts on your pages against their sources). Merchant Center uses the Search Console key unless you give it a file of its own. Each optional tool explains what it needs when its key is missing.
 - Node.js 22.12 or later. The server runs with `npx`, pinned to an exact version.
 
 Claude Code asks for these values when you enable the plugin. Sensitive values are kept in its credential store. The server runs in Claude Code, and in Cowork on your own machine. It doesn't run in claude.ai chat, where the skills explain what's needed instead of guessing.
