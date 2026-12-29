@@ -1,15 +1,15 @@
 # Houtini SEO Audit Console for Claude
 
-Technical SEO worked from your own data, not from guesses. This plugin starts **SEO Audit Console**, a local MCP server. It pulls your Google Search Console history, crawls your site, checks URLs with Google's URL Inspection API, and keeps it all in one SQLite database on your machine, joined on a normalised URL. It runs 195 checks and ranks each finding by the clicks it is costing you, divided by the effort to fix it.
+Technical SEO worked from your own data, not from guesses. This plugin starts **SEO Audit Console**, a local MCP server. It pulls your Google Search Console history, crawls your site, checks URLs with Google's URL Inspection API, and keeps it all in one SQLite database on your machine, joined on a normalised URL. It runs 196 checks and ranks each finding by the clicks it is costing you, divided by the effort to fix it.
 
 Four skills teach Claude SEO practice that depends on that joined data:
 
-- **seo-audit**: a prioritised technical audit. It works at template level, checks claims against Google's own index data, and produces paste-ready fixes.
+- **seo-audit**: one request collects the data, runs the audit and gets you a written SEO and content audit, with a PDF if you want it. It works at template level, checks claims against Google's own index data, and produces paste-ready fixes.
 - **traffic-drop-diagnosis**: separates lost demand, lost rankings, lost click-through, deindexing and site changes, per page and with dates.
 - **striking-distance-content**: finds page-two queries whose ranking page never answers them, checks for cannibalisation first, and drafts only from the page's own material.
 - **recover-link-equity**: finds backlinks and internal PageRank leaking into 404s, redirect chains and unindexed pages, and builds a verified 301 map.
 
-Ask in plain words, for example "audit example.com and tell me what to fix first" or "why did traffic drop in March?".
+Ask in plain words, for example "audit my site, example.com" or "why did traffic drop in March?".
 
 ## Install
 
@@ -50,8 +50,8 @@ Everything else works without it. Of the four skills, only **striking-distance-c
 - **Public sources**: Wikidata, Wikipedia, Google News, Google's search status page, GDELT, Apple Podcasts, the Internet Archive, Nager.Date (public holidays) and the UK's Office for National Statistics, only when you run a tool or report that uses them. They get the topic, site address or country you asked about, never your Search Console figures. Settings in the dashboard lists each one and can turn it off. The server log report also reads the crawler address lists that AI companies publish.
 - **Other websites**: some reports read public pages, such as a competitor's page or an article that mentions you.
 - **Bing and Google notices**: telling Bing about changed pages (IndexNow) or Google about job listings happens only when you press the button for it.
-- **DataForSEO and Majestic**: only when you have added their keys and run one of their tools. These calls are billed to your accounts, and the skills ask before making them.
-- **Hugging Face**: a one-time download of two small local models (about 25 MB each) for passage scoring and duplicate detection, only if you have installed the add-on above. The models then run on your machine.
+- **DataForSEO and Majestic**: only when you have added their keys and run one of their tools. These calls are billed to your accounts, and the skills ask before making them. That includes the ranking history an audit can fetch, about $0.21.
+- **Hugging Face**: a one-time download of two small local models (about 175 MB in all) for passage scoring and duplicate detection, only if you have installed the add-on above. The models then run on your machine.
 - **Nothing goes to Houtini.** Your data stays in a local SQLite file (`data_location` shows where). A local dashboard is served on 127.0.0.1.
 
 ## Licence

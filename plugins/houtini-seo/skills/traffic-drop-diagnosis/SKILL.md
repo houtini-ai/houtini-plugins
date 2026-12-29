@@ -12,9 +12,10 @@ A drop has one of five causes, and each needs a different fix: **demand fell, ra
 ## 1. Pin down the shape of the drop
 
 - `sync_gsc` (incremental) with a `startDate` that covers at least 4 weeks before the drop.
-- `query_data` on `search_analytics`, grouped by date: find the day it starts. Then group by page and by query over the before and after windows to see where the loss sits.
+- `query_data` on `gsc_site_totals`, grouped by date: find the day it starts. These are Google's own totals for the whole site. Then group `gsc_page_totals` by page and `gsc_query_totals` by query over the before and after windows to see where the loss sits.
 - **Weight position by impressions when you aggregate.** A plain average of positions misleads.
-- Page totals and site totals include anonymised queries that the query-level rows miss. Make it clear which one you're quoting.
+- Page and site totals include anonymised queries that the query-level rows miss. Make it clear which one you're quoting.
+- `search_analytics` is for a query and a page together. Don't add up its impressions for a query: a search that showed three of the site's pages is in it three times.
 
 ## 2. Separate the five causes, per affected page
 

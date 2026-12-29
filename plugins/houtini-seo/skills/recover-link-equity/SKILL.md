@@ -18,7 +18,7 @@ Links a site has already earned are cheaper than new ones. When a backlink point
 ## 2. Internal links that leak
 
 - Run `query_audit` on `redirect-chain`, `internal-links-to-redirects` and `broken-internal-links` from the latest `run_audit`. `fix_finding` collapses each chain to a single hop and writes the rule (htaccess, nginx or Next.js).
-- Find pages with impressions but few internal links (in-degree in `pages`, clicks in `search_analytics`). `fix_finding` suggests internal links to them from the site's highest-PageRank indexable pages.
+- Find pages with impressions but few internal links (in-degree in `pages`, clicks and impressions in `gsc_page_totals`). `fix_finding` suggests internal links to them from the site's highest-PageRank indexable pages.
 
 ## 3. Equity versus the index
 

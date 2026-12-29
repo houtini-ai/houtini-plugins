@@ -2,7 +2,7 @@
   "mcpServers": {
     "seo-audit-console": {
       "command": "npx",
-      "args": ["-y", "@houtini/seo-audit-console@1.5.0"],
+      "args": ["-y", "@houtini/seo-audit-console@1.6.4"],
       "env": {
         "CLAUDE_PLUGIN_OPTION_GOOGLE_CREDENTIALS_FILE": "${user_config.google_credentials_file}",
         "CLAUDE_PLUGIN_OPTION_DATAFORSEO_USERNAME": "${user_config.dataforseo_username}",
