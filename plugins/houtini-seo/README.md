@@ -2,49 +2,29 @@
 
 Type one sentence, "Audit my site, yoursite.com", and Claude does the rest. It crawls your site, collects your Google Search Console history, asks Google how it sees your top pages and runs up to 196 checks. All of it goes into a database on your own computer, and Claude works from that. The audit costs nothing to run, because all it needs is Search Console, which is free.
 
-![The Summary page: a one-line verdict, a list of five things to do first, and boxes for clicks, site health, pages in Google and speed on phones](./images/summary.png)
-
-_The first page of the dashboard. The pictures here are of a made-up demo shop._
-
 ## Your site's data, in a database on your own computer
 
 Your search history, crawls and audits for a site are kept in a single file on your computer, an SQLite database. When you ask a question, Claude queries that file and gets back only the rows or totals it asked for. So even on a big site, the full set of data is never loaded into the conversation. After your first audit, only new days of search data are fetched, and what's already in the database stays there. Nothing is sent to Houtini.
 
 ## "Audit my site, yoursite.com"
 
-When the checks are done, Claude writes you an SEO audit and a content audit, and offers both as a page you can print, or as a PDF with a free add-on. There's also a dashboard on your computer, which starts with a one-line verdict and the five things to do first. Findings are ranked by the clicks a fix could win for the time it takes. For some of them Claude can write the fix for you to apply - a redirect, say, which sends an old address on to the right page. The tool never changes your site.
+When the checks are done, Claude writes you an SEO audit and a content audit, and offers both as a page you can print, or as a PDF with a free add-on. There's also a dashboard on your computer, which starts with a one-line verdict and the five things to do first ([see it on GitHub](https://github.com/houtini-ai/seo-audit)). Findings are ranked by the clicks a fix could win for the time it takes. For some of them Claude can write the fix for you to apply - a redirect, say, which sends an old address on to the right page. The tool never changes your site.
 
 ## "Why did traffic drop in March?"
 
 The answer comes page by page, with dates. Claude separates five possible causes: fewer people searching, rankings you lost, fewer clicks from the same rankings, pages Google dropped and changes made to the site.
 
-![A table of pages losing clicks, with clicks before and now, the drop as a percentage and the change in position](./images/content-decay.png)
-
-_Pages that have lost clicks, with the biggest loss first._
-
 ## "Crawl my site and show me what's broken"
 
 Claude can crawl your site with the plugin's own crawler, which follows the links from page to page and keeps each page's title, headings, text and links, along with any errors. If your site relies on JavaScript, you can ask for a separate check that opens a sample of pages in a real browser. It shows you which have content or links that only appear once the scripts have run, or content that the scripts remove. That check needs Playwright, a free add-on.
-
-![The Crawl page: boxes for pages crawled, indexable pages, errors and redirects, above a list of what to fix](./images/crawl.png)
-
-_The crawl report, with its list of what to fix._
 
 ## "Which pages are close to page one?"
 
 Claude finds the searches where a page of yours sits on page two of Google and doesn't clearly answer what people were looking for. Before it suggests anything, it checks that two of your own pages aren't competing for the same search. Then it drafts the improvement, using only what the page already says.
 
-![A table of searches just off page one, with the clicks to gain, position, impressions and click rate for each](./images/quick-wins.png)
-
-_Searches just off page one, ranked by the clicks to gain._
-
 ## "Which links are going to waste?"
 
 Claude finds the links that lead to a broken page, or to one that has moved. It covers the links on your own site and other sites' links to you, and builds a list of redirects to put them right, with each destination checked. For other sites' links it needs DataForSEO, which is paid.
-
-![A table of links to broken pages: the page each link is on, where it goes and its text, with an Ask Claude to fix these button](./images/broken-links.png)
-
-_Links to a broken page, with a button that asks Claude for the fixes._
 
 ## What it costs
 
@@ -62,23 +42,13 @@ In Claude Code (v2.1.275 or later):
 
 - A Google Cloud service account JSON key that is a user on your Search Console property (required). [The setup guide](https://github.com/houtini-ai/seo-audit/blob/master/manual/getting-started.md) shows each screen, and it takes about ten minutes the first time.
 - Optional: DataForSEO API credentials (SERP, keyword and backlink data), a Majestic key (Trust Flow), a Chrome UX Report API key (field Core Web Vitals), and a Gemini API key (checks facts on your pages against their sources). Merchant Center uses the Search Console key unless you give it a file of its own. Each optional tool explains what it needs when its key is missing.
-- Node.js 22.12 or later. The server runs with `npx`, pinned to an exact version.
+- Node.js 22.12 or later. Each release of the plugin starts one exact version of the server.
 
 Claude Code asks for these values when you enable the plugin. Sensitive values are kept in its credential store. The server runs in Claude Code, and in Cowork on your own machine. It doesn't run in claude.ai chat, where the skills explain what's needed instead of guessing.
 
 ### Optional: the text-model add-on
 
-Passage scoring, duplicate detection, drafting briefs, and the Research reports that compare what your pages say use small text models on your own computer. The package that runs them is about 470 MB, so it isn't part of the install. Add it once, on a Mac or Linux:
-
-```
-npm install --prefix ~/.seo-audit-console/model @huggingface/transformers@4.3.1
-```
-
-On Windows, in PowerShell:
-
-```
-npm install --prefix "$HOME\.seo-audit-console\model" @huggingface/transformers@4.3.1
-```
+Passage scoring, duplicate detection, drafting briefs, and the Research reports that compare what your pages say use small text models on your own computer. The package that runs them is about 470 MB, so it isn't part of the install. [The setup guide](https://github.com/houtini-ai/seo-audit/blob/master/manual/getting-started.md#the-text-model-add-on) shows how to add it.
 
 Everything else works without it. Of the four skills, only **striking-distance-content** uses it.
 
