@@ -22,7 +22,7 @@ A drop has one of five causes, and each needs a different fix: **demand fell, ra
 | Pattern in the data | Cause | Next step |
 |---|---|---|
 | Impressions down, position flat | Demand fell (seasonality, the topic cooled) | Compare the same window last year. Often there's nothing to fix. |
-| Position down | Rankings fell | Check what changed on the page (step 3) and who now outranks it. `ranked_keywords` scoped to the URL is a paid call, so say so first. |
+| Position down | Rankings fell | Check what changed on the page (step 3) and who now outranks it. `ranked_keywords` scoped to the URL is a paid call, so pass on what it cost. |
 | Position flat, CTR down | Something now sits above the result | Run the `ctr-below-expected` check, then `serp_features` (paid) to find the AI Overview, snippet or pack that appeared |
 | Impressions to zero on some URLs | Left the index | `inspect_urls` on those URLs: coverage state, and Google's canonical versus yours |
 | Drop starts on a deploy date | The site changed | Step 3 |

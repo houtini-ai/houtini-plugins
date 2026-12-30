@@ -1,7 +1,7 @@
 {
   "name": "houtini-seo",
   "displayName": "Houtini SEO Audit Console",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "description": "Ask Claude to audit your site and get a list of fixes, most clicks for the least effort first",
   "author": {
     "name": "Houtini Ltd",

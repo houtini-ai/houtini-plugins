@@ -17,7 +17,7 @@ A useful audit answers one question: **which fixes recover the most clicks for t
 ## 2. Load fresh data
 
 - `refresh_property` is the whole audit in one call, and takes a plain domain. It syncs Search Console (new days only after the first time), crawls, samples URL Inspection, reads CrUX when its key is set, then runs the audit and updates the dashboard.
-- The audit is free. Ranking history is left out unless you pass `ranks:true`, a **paid** DataForSEO call of about $0.21. Offer it, and pass `ranks:true` only when the user wants it: the tool gives the price and waits for their yes.
+- The audit is free. Ranking history is left out unless you pass `ranks:true`, a **paid** DataForSEO call of about $0.21. Offer it, and pass `ranks:true` only when the user wants it: it buys the history straight away.
 - It runs as a background job. Stay with it: call `check_sync_status` about once a minute until its state is `completed`, then do what its `next` field says. If you can't wait or set a timer, tell the user you can't alert them and that they can ask.
 - On a large site, cap the crawl with `maxPages`. To leave out facets, filters and pagination, run `start_crawl` with `excludePatterns` first, then `refresh_property` with `crawl:false`.
 - If the result says a firewall refused the crawler, say so, and don't call the pages it couldn't read broken.
@@ -50,4 +50,4 @@ If site health changed since an audit made before 1.6.4, say that the way it is 
 
 ## Cost discipline
 
-Everything in steps 1–6 is free, apart from the ranking history in step 2 if the user asks for it. DataForSEO tools (`ranked_keywords`, `serp_features`, `pull_backlinks` and the other Labs tools) cost the user money on every live call. Each one gives its price and waits for a yes before it buys anything; an answer already stored comes back free. Say which call you want to make and why, and never give the yes yourself. Never loop them over many keywords or domains.
+Everything in steps 1–6 is free, apart from the ranking history in step 2 if the user asks for it. DataForSEO tools (`ranked_keywords`, `serp_features`, `pull_backlinks` and the other Labs tools) cost the user money on every live call. Each one buys as soon as it is called, and the reply usually says what it cost; `confirm:false` gives the price only, and an answer already stored comes back free. Make one when the user's question needs it, and pass the cost on in your answer. Never loop them over many keywords or domains.
