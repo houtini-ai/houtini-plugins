@@ -1,7 +1,7 @@
 {
   "name": "houtini-seo",
   "displayName": "Houtini SEO Audit Console",
-  "version": "1.6.4",
+  "version": "1.7.0",
   "description": "Technical SEO in Claude Code, worked from your own data: Google Search Console history, a first-party crawl, URL Inspection and optional DataForSEO, Majestic and CrUX, joined in one local database. Skills for a prioritised audit, traffic-drop diagnosis, striking-distance rewrites and link-equity recovery.",
   "author": {
     "name": "Houtini Ltd",

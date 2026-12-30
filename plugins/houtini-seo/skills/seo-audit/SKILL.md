@@ -17,7 +17,7 @@ A useful audit answers one question: **which fixes recover the most clicks for t
 ## 2. Load fresh data
 
 - `refresh_property` is the whole audit in one call, and takes a plain domain. It syncs Search Console (new days only after the first time), crawls, samples URL Inspection, reads CrUX when its key is set, then runs the audit and updates the dashboard.
-- Pass `ranks:false` unless the user agrees to the ranking history. That step is a **paid** DataForSEO call of about $0.21.
+- The audit is free. Ranking history is left out unless you pass `ranks:true`, a **paid** DataForSEO call of about $0.21. Offer it, and pass `ranks:true` only when the user wants it: the tool gives the price and waits for their yes.
 - It runs as a background job. Stay with it: call `check_sync_status` about once a minute until its state is `completed`, then do what its `next` field says. If you can't wait or set a timer, tell the user you can't alert them and that they can ask.
 - On a large site, cap the crawl with `maxPages`. To leave out facets, filters and pagination, run `start_crawl` with `excludePatterns` first, then `refresh_property` with `crawl:false`.
 - If the result says a firewall refused the crawler, say so, and don't call the pages it couldn't read broken.
@@ -46,8 +46,8 @@ Most technical faults come from a template, not a single page. Run `list_templat
 
 For each fix: what's wrong, the template or URLs affected, the clicks at stake (from Search Console), the evidence, and the artefact. Give the dashboard link, and offer a PDF: `export_report` with `format:"a4"` and your written audit as `commentary`. The PDF needs the optional Playwright browser; without it the user gets an HTML page to print.
 
-If site health changed since an audit made before 1.6.4, say that the way it is scored changed too: pages that are gone, redirected or kept out of Google no longer count as healthy.
+If site health changed since an audit made before 1.6.4, say that the way it is scored changed too: pages that are gone, redirected or kept out of Google no longer count as healthy. The first audit made on 1.7.0 leaves three structured data checks out of its new and fixed counts, because the checks changed and the site didn't.
 
 ## Cost discipline
 
-Everything in steps 1–6 is free, apart from the ranking history in step 2. DataForSEO tools (`ranked_keywords`, `serp_features`, `pull_backlinks` and the other Labs tools) cost the user money on every live call. Name the call and why before making it. Never loop them over many keywords or domains.
+Everything in steps 1–6 is free, apart from the ranking history in step 2 if the user asks for it. DataForSEO tools (`ranked_keywords`, `serp_features`, `pull_backlinks` and the other Labs tools) cost the user money on every live call. Each one gives its price and waits for a yes before it buys anything; an answer already stored comes back free. Say which call you want to make and why, and never give the yes yourself. Never loop them over many keywords or domains.

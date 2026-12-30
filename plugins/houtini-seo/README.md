@@ -50,7 +50,7 @@ Everything else works without it. Of the four skills, only **striking-distance-c
 - **Public sources**: Wikidata, Wikipedia, Google News, Google's search status page, GDELT, Apple Podcasts, the Internet Archive, Nager.Date (public holidays) and the UK's Office for National Statistics, only when you run a tool or report that uses them. They get the topic, site address or country you asked about, never your Search Console figures. Settings in the dashboard lists each one and can turn it off. The server log report also reads the crawler address lists that AI companies publish.
 - **Other websites**: some reports read public pages, such as a competitor's page or an article that mentions you.
 - **Bing and Google notices**: telling Bing about changed pages (IndexNow) or Google about job listings happens only when you press the button for it.
-- **DataForSEO and Majestic**: only when you have added their keys and run one of their tools. These calls are billed to your accounts, and the skills ask before making them. That includes the ranking history an audit can fetch, about $0.21.
+- **DataForSEO and Majestic**: only when you have added their keys and run one of their tools. These calls are billed to your accounts. Every paid DataForSEO tool gives its price and waits for your yes before it buys anything. An audit is free unless you ask for ranking history too, about $0.21.
 - **Hugging Face**: a one-time download of two small local models (about 175 MB in all) for passage scoring and duplicate detection, only if you have installed the add-on above. The models then run on your machine.
 - **Nothing goes to Houtini.** Your data stays in a local SQLite file (`data_location` shows where). A local dashboard is served on 127.0.0.1.
 
