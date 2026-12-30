@@ -9,7 +9,7 @@
     {
       "name": "houtini-seo",
       "source": "./plugins/houtini-seo",
-      "description": "Technical SEO audits in Claude: Search Console history, a site crawl and DataForSEO joined in one local database, 196 checks ranked by recoverable clicks."
+      "description": "Ask Claude to audit your site and get a list of fixes, most clicks for the least effort first"
     },
     {
       "name": "houtini-ai-detect",
