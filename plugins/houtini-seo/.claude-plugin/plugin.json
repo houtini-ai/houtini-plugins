@@ -1,8 +1,8 @@
 {
   "name": "houtini-seo",
   "displayName": "Houtini SEO Audit Console",
-  "version": "1.8.3",
-  "description": "Ask Claude to audit your site and get a list of fixes, most clicks for the least effort first. Needs Node.js 22.19 or later",
+  "version": "1.8.5",
+  "description": "Professional SEO audits in Claude: technical, content, internal links and AI search (AIO), with the fixes in order of the clicks they could win. Then content planning, traffic-drop diagnosis and, with a DataForSEO account, keyword, competitor and backlink research. Works from your own Search Console data and a crawl of your site. Needs Node.js 22.19 or later",
   "author": {
     "name": "Houtini Ltd",
     "url": "https://houtini.com"
@@ -15,7 +15,14 @@
   "license": "Apache-2.0",
   "keywords": [
     "seo",
+    "seo-audit",
     "technical-seo",
+    "content-audit",
+    "ai-search",
+    "aio",
+    "keyword-research",
+    "competitor-research",
+    "backlinks",
     "google-search-console",
     "site-audit",
     "crawler",

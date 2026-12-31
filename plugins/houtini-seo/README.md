@@ -1,5 +1,7 @@
 # SEO Audit Console for Claude
 
+**Professional SEO audits in Claude: technical, content, internal links and AI search (AIO), with the fixes in order of the clicks they could win.** Then content planning, traffic-drop diagnosis and, with a DataForSEO account, keyword, competitor and backlink research. It all works from your own Search Console data and a crawl of your site.
+
 Type one sentence, "Audit my site, yoursite.com", and Claude does the rest. It crawls your site, collects your Google Search Console history, asks Google how it sees your top pages and runs up to 196 checks. All of it goes into a database on your own computer, and Claude works from that. The audit costs nothing to run, because all it needs is Search Console, which is free.
 
 ## Your site's data, in a database on your own computer
@@ -69,7 +71,7 @@ Everything else works without it. Of the four skills, only **striking-distance-c
 
 ## Why Claude warns you
 
-When you add this plugin, Claude says it "can run code there without asking". It says that about every plugin that runs on your computer, and it's right to: this one is a program. It has to be, because it crawls your site and keeps your data on your own machine instead of ours. This is all it does there:
+When you add this plugin, Claude says it "can run code there without asking". It says that about plugins that run on your computer, and it's right to: this one is a program. It has to be, because it crawls your site and keeps your data on your own machine instead of ours. This is all it does there:
 
 | | |
 |---|---|

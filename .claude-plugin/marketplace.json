@@ -1,6 +1,6 @@
 {
   "name": "houtini",
-  "description": "Houtini's Claude plugins: technical SEO audits from your own search data, and AI-writing checks that run on your own machine.",
+  "description": "Houtini's Claude plugins: SEO audits (technical, content and AI search) from your own search data, and AI-writing checks that run on your own machine.",
   "owner": {
     "name": "Houtini Ltd",
     "url": "https://houtini.com"
@@ -9,7 +9,7 @@
     {
       "name": "houtini-seo",
       "source": "./plugins/houtini-seo",
-      "description": "Ask Claude to audit your site and get a list of fixes, most clicks for the least effort first. Needs Node.js 22.19 or later"
+      "description": "Professional SEO audits in Claude: technical, content, internal links and AI search (AIO), with the fixes in order of the clicks they could win. Then content planning, traffic-drop diagnosis and, with a DataForSEO account, keyword, competitor and backlink research. Works from your own Search Console data and a crawl of your site. Needs Node.js 22.19 or later"
     },
     {
       "name": "houtini-ai-detect",

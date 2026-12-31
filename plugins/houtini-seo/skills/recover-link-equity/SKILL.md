@@ -11,13 +11,13 @@ Links a site has already earned are cheaper than new ones. When a backlink point
 
 ## 1. Dead URLs with value
 
-- `pull_backlinks` is **paid** (DataForSEO). Say so, then run it once; results are cached.
+- `pull_backlinks` is **paid** (DataForSEO). Say so, then run it once; results are cached. It runs as a background job, so call `check_sync_status` until it's completed.
 - `triage_404s` turns the crawl's 404s and 410s into a redirect map. For each dead URL it weighs backlinks, referring domains, clicks and impressions, and picks the closest live page by slug. It then checks live that the URL isn't already redirected or back up, so a stale crawl never produces a wrong 301. The results come in three buckets: **redirect**, **review** and **ignore**.
 - Ship only the **redirect** bucket without discussion. Present the **review** bucket to the user with reasons.
 
 ## 2. Internal links that leak
 
-- Run `query_audit` on `redirect-chain`, `internal-links-to-redirects` and `broken-internal-links` from the latest `run_audit`. `fix_finding` collapses each chain to a single hop and writes the rule (htaccess, nginx or Next.js).
+- Run `query_audit` on `redirect-chain`, `internal-links-to-redirects` and `broken-internal-links` from the latest `run_audit`. For a redirect chain, `fix_finding` writes a rule that makes it one hop (htaccess, nginx or Next.js). For internal links that go through a redirect, it lists the pages to edit and the address to use. For a broken link, a rule whose destination is only a guess comes commented out: show the user the guess first.
 - Find pages with impressions but few internal links (in-degree in `pages`, clicks and impressions in `gsc_page_totals`). `fix_finding` suggests internal links to them from the site's highest-PageRank indexable pages.
 
 ## 3. Equity versus the index
