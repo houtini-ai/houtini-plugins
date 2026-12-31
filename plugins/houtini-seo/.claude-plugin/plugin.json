@@ -1,7 +1,7 @@
 {
   "name": "houtini-seo",
   "displayName": "Houtini SEO Audit Console",
-  "version": "1.8.2",
+  "version": "1.8.3",
   "description": "Ask Claude to audit your site and get a list of fixes, most clicks for the least effort first. Needs Node.js 22.19 or later",
   "author": {
     "name": "Houtini Ltd",

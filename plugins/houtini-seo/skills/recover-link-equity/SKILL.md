@@ -33,3 +33,7 @@ Check every proposed 301 target with `probe_urls`: final status 200, one hop, ca
 ## Report
 
 A paste-ready redirect map ordered by referring domains then clicks; internal-link additions as source page → target page → suggested anchor; and the unindexed high-PageRank pages, each with its likely cause. State which steps used paid calls.
+
+---
+
+Licence: Apache-2.0. houtini.com - for help or enquiries contact hello@houtini.com

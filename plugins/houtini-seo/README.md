@@ -44,7 +44,7 @@ SEO Audit Console is free for one person, and that includes your own paid work. 
 
 The first start downloads the console, so it can take half a minute or more. If Claude says it couldn't connect, start another new session. If you see "Connection closed" or "'npx' is not recognized", Claude can't find Node.js: install it, then close Claude completely and open it again.
 
-When it's running, ask Claude to "List my Search Console properties", then "Audit my site, yoursite.com".
+When it's running, ask Claude to "List my Search Console properties". It shows your sites and offers a first audit. You can also open the dashboard, where each site you can audit has a **Run first audit** button.
 
 ## What you need
 

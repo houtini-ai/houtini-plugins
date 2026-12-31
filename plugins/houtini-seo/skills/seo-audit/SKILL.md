@@ -14,7 +14,7 @@ A useful audit answers one question: **which fixes recover the most clicks for t
 - Call `seo_audit_help` first; it's free. It says which sources are on (Search Console, DataForSEO, Majestic, CrUX) and what's missing.
 - Call `list_properties` and use the `siteUrl` exactly as returned (`sc-domain:example.com` or `https://example.com/`). An empty list means the service account's email isn't a user on the property yet. Tell the user to add it in Search Console.
 - When the user only asked to see their properties, or none of them has been audited yet, don't stop at the list. Offer the two next steps in one sentence: an audit of a property they pick, which is free, and the dashboard. For example: "Shall I audit one of these? It's free, and I'll open the dashboard when it's done." Start neither until they answer.
-- The dashboard has nothing to show for a site until it has been audited once. If the user asks for it first, say so and offer the audit.
+- Until a site has been audited, the dashboard has no figures for it: its first page lists the sites with a **Run first audit** button each. If the user asks for the dashboard first, open it and tell them about the button, or offer to start the audit from here.
 
 ## 2. Load fresh data
 
@@ -53,3 +53,7 @@ If site health changed since an audit made before 1.6.4, say that the way it is 
 ## Cost discipline
 
 Everything in steps 1–6 is free, apart from the ranking history in step 2 if the user asks for it. DataForSEO tools (`ranked_keywords`, `serp_features`, `pull_backlinks` and the other Labs tools) cost the user money on every live call. Each one buys as soon as it is called, and the reply says what it cost; `confirm:false` gives the price only, and an answer already stored comes back free. Make one when the user's question needs it, and pass the cost on in your answer. Never loop them over many keywords or domains.
+
+---
+
+Licence: Apache-2.0. houtini.com - for help or enquiries contact hello@houtini.com

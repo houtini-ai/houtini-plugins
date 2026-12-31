@@ -24,3 +24,7 @@ The fastest content wins come from demand Google is already showing the site: qu
 For each recommendation: the query, its impressions and current position (impression-weighted), the page, what the page is missing, and the drafted passage or the consolidation plan. Order by impressions at stake.
 
 Re-run `score_passages` after the user re-crawls, to confirm the rewrite now answers the query.
+
+---
+
+Licence: Apache-2.0. houtini.com - for help or enquiries contact hello@houtini.com

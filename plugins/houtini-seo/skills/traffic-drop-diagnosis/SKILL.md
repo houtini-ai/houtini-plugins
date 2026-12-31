@@ -37,3 +37,7 @@ A drop has one of five causes, and each needs a different fix: **demand fell, ra
 Give the cause, the pages it applies to, the date it started, and the evidence rows. Rank the pages by clicks lost. Then give the fix for each cause, using `fix_finding` for redirects and canonicals. Say plainly which pages simply lost demand and need no action.
 
 Everything here except `serp_features` and `ranked_keywords` is free and local.
+
+---
+
+Licence: Apache-2.0. houtini.com - for help or enquiries contact hello@houtini.com
