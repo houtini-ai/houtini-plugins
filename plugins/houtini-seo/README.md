@@ -32,17 +32,25 @@ SEO Audit Console is free for one person, and that includes your own paid work. 
 
 ## Install
 
-In Claude Code (v2.1.275 or later):
+**You need Node.js 22.19 or later on your computer first.** The plugin won't start without it. If you don't have it, [download the version marked LTS](https://nodejs.org/en/download) and install it, then restart Claude.
+
+**In the Claude app**, open **Plugins**, search for `houtini` and choose **Houtini SEO Audit Console**. Click **Add**, then **Continue**, then **Open settings**. Enter the path to your Google key file, and click **Save** both times. Then start a new session, because the one you have open doesn't pick up the settings.
+
+**In Claude Code** (v2.1.275 or later):
 
 ```
 /plugin install houtini-seo --marketplace houtini-ai/houtini-plugins
 ```
 
+The first start downloads the console, so it can take half a minute or more. If Claude says it couldn't connect, start another new session. If you see "Connection closed" or "'npx' is not recognized", Claude can't find Node.js: install it, then close Claude completely and open it again.
+
+When it's running, ask Claude to "List my Search Console properties", then "Audit my site, yoursite.com".
+
 ## What you need
 
 - A Google Cloud service account JSON key that is a user on your Search Console property (required). [The setup guide](https://github.com/houtini-ai/seo-audit/blob/master/manual/getting-started.md) shows each screen, and it takes about ten minutes the first time.
 - Optional: DataForSEO API credentials (SERP, keyword and backlink data), a Majestic key (Trust Flow), a Chrome UX Report API key (field Core Web Vitals), and a Gemini API key (checks facts on your pages against their sources). Merchant Center uses the Search Console key unless you give it a file of its own. Each optional tool explains what it needs when its key is missing.
-- Node.js 22.12 or later. Each release of the plugin starts one exact version of the server.
+- Node.js 22.19 or later, as above. Each release of the plugin starts one exact version of the server.
 
 Claude Code asks for these values when you enable the plugin. Sensitive values are kept in its credential store. The server runs in Claude Code, and in Cowork on your own machine. It doesn't run in claude.ai chat, where the skills explain what's needed instead of guessing.
 

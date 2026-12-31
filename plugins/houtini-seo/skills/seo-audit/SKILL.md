@@ -13,6 +13,8 @@ A useful audit answers one question: **which fixes recover the most clicks for t
 
 - Call `seo_audit_help` first; it's free. It says which sources are on (Search Console, DataForSEO, Majestic, CrUX) and what's missing.
 - Call `list_properties` and use the `siteUrl` exactly as returned (`sc-domain:example.com` or `https://example.com/`). An empty list means the service account's email isn't a user on the property yet. Tell the user to add it in Search Console.
+- When the user only asked to see their properties, or none of them has been audited yet, don't stop at the list. Offer the two next steps in one sentence: an audit of a property they pick, which is free, and the dashboard. For example: "Shall I audit one of these? It's free, and I'll open the dashboard when it's done." Start neither until they answer.
+- The dashboard has nothing to show for a site until it has been audited once. If the user asks for it first, say so and offer the audit.
 
 ## 2. Load fresh data
 

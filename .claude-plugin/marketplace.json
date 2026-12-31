@@ -9,7 +9,7 @@
     {
       "name": "houtini-seo",
       "source": "./plugins/houtini-seo",
-      "description": "Ask Claude to audit your site and get a list of fixes, most clicks for the least effort first"
+      "description": "Ask Claude to audit your site and get a list of fixes, most clicks for the least effort first. Needs Node.js 22.19 or later"
     },
     {
       "name": "houtini-ai-detect",
