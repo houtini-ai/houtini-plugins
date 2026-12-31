@@ -28,7 +28,7 @@ Claude finds the links that lead to a broken page, or to one that has moved. It 
 
 ## What it costs
 
-SEO Audit Console is free for one person, and that includes your own paid work. Teams, and companies with more than one person, need a commercial licence. DataForSEO and Majestic are optional paid services. A paid DataForSEO lookup runs when you ask for it, and the reply usually says what it cost.
+SEO Audit Console is free for one person, and that includes your own paid work. Teams, and companies with more than one person, need a commercial licence. DataForSEO and Majestic are optional paid services. A paid DataForSEO lookup runs when you ask for it, and the reply says what it cost.
 
 ## Install
 
@@ -66,7 +66,7 @@ Everything else works without it. Of the four skills, only **striking-distance-c
 - **Public sources**: Wikidata, Wikipedia, Google News, Google's search status page, GDELT, Apple Podcasts, the Internet Archive, Nager.Date (public holidays) and the UK's Office for National Statistics, only when you run a tool or report that uses them. They get the topic, site address or country you asked about, never your Search Console figures. Settings in the dashboard lists each one and can turn it off. The server log report also reads the crawler address lists that AI companies publish.
 - **Other websites**: some reports read public pages, such as a competitor's page or an article that mentions you.
 - **Bing and Google notices**: telling Bing about changed pages (IndexNow) or Google about job listings happens only when you press the button for it.
-- **DataForSEO and Majestic**: only when you have added their keys and run one of their tools. These calls are billed to your accounts. A paid DataForSEO lookup runs when you ask for it, and the reply usually says what it cost. If you want the price first, ask for that instead. An audit is free unless you ask for ranking history too, about $0.21.
+- **DataForSEO and Majestic**: only when you have added their keys and run one of their tools. These calls are billed to your accounts. A paid DataForSEO lookup runs when you ask for it, and the reply says what it cost. If you want the price first, ask for that instead. An audit is free unless you ask for ranking history too, about $0.21.
 - **Hugging Face**: a one-time download of two small local models (about 175 MB in all) for passage scoring and duplicate detection, only if you have installed the add-on above. The models then run on your machine.
 - **Nothing goes to Houtini.** Your data stays in a local SQLite file (`data_location` shows where). A local dashboard is served on 127.0.0.1.
 
@@ -216,7 +216,7 @@ Everything else works without it. Of the four skills, only **striking-distance-c
 - Download everything to Excel or CSV
 - Send the whole dashboard as one file
 
-\* Uses DataForSEO, a paid service. It runs when you ask for it, and the reply usually says what it cost.
+\* Uses DataForSEO, a paid service. It runs when you ask for it, and the reply says what it cost.
 
 ## Licence
 

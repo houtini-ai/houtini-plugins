@@ -50,4 +50,4 @@ If site health changed since an audit made before 1.6.4, say that the way it is 
 
 ## Cost discipline
 
-Everything in steps 1–6 is free, apart from the ranking history in step 2 if the user asks for it. DataForSEO tools (`ranked_keywords`, `serp_features`, `pull_backlinks` and the other Labs tools) cost the user money on every live call. Each one buys as soon as it is called, and the reply usually says what it cost; `confirm:false` gives the price only, and an answer already stored comes back free. Make one when the user's question needs it, and pass the cost on in your answer. Never loop them over many keywords or domains.
+Everything in steps 1–6 is free, apart from the ranking history in step 2 if the user asks for it. DataForSEO tools (`ranked_keywords`, `serp_features`, `pull_backlinks` and the other Labs tools) cost the user money on every live call. Each one buys as soon as it is called, and the reply says what it cost; `confirm:false` gives the price only, and an answer already stored comes back free. Make one when the user's question needs it, and pass the cost on in your answer. Never loop them over many keywords or domains.
