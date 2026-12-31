@@ -34,7 +34,7 @@ SEO Audit Console is free for one person, and that includes your own paid work. 
 
 **You need Node.js 22.19 or later on your computer first.** The plugin won't start without it. If you don't have it, [download the version marked LTS](https://nodejs.org/en/download) and install it, then restart Claude.
 
-**In the Claude app**, open **Plugins**, search for `houtini` and choose **Houtini SEO Audit Console**. Click **Add**, then **Continue**, then **Open settings**. Enter the path to your Google key file, and click **Save** both times. Then start a new session, because the one you have open doesn't pick up the settings.
+**In the Claude app**, open **Plugins**, search for `houtini` and choose **Houtini SEO Audit Console**. Click **Add**, then **Continue** ([why Claude warns you](#why-claude-warns-you)), then **Open settings**. Enter the path to your Google key file, and click **Save** both times. Then start a new session, because the one you have open doesn't pick up the settings.
 
 **In Claude Code** (v2.1.275 or later):
 
@@ -66,6 +66,25 @@ Everything else works without it. Of the four skills, only **striking-distance-c
 - **traffic-drop-diagnosis**: separates lost demand, lost rankings, lost click-through, deindexing and site changes, per page and with dates.
 - **striking-distance-content**: finds page-two queries whose ranking page never answers them, checks for cannibalisation first, and drafts only from the page's own material.
 - **recover-link-equity**: finds backlinks and internal PageRank leaking into 404s, redirect chains and unindexed pages, and builds a verified 301 map.
+
+## Why Claude warns you
+
+When you add this plugin, Claude says it "can run code there without asking". It says that about every plugin that runs on your computer, and it's right to: this one is a program. It has to be, because it crawls your site and keeps your data on your own machine instead of ours. This is all it does there:
+
+| | |
+|---|---|
+| **Runs** | One Node.js program, started by Claude. It starts no other program, unless you add Playwright for PDFs and JavaScript checks, which opens its own Chromium. |
+| **Reads** | Its own data folder, and the Google key file you point it to. Its Settings page also looks in Claude's settings files, to tell you which of its keys are set. It shows the names, never the values, and doesn't change those files. |
+| **Writes** | Its data folder (`Documents/seo-audit-console`, unless you choose another), a small settings file in your home folder, and a cache for the optional downloads. |
+| **Opens** | A dashboard at `127.0.0.1`, which only your own computer can reach. |
+| **Sends** | Only what [the next section](#what-it-sends-and-where) lists. Nothing goes to Houtini, and there is no telemetry. |
+| **Spends** | Nothing, unless you add a paid DataForSEO or Majestic account. Then it pays only for lookups you ask for or put on a schedule. |
+
+It never changes your website.
+
+**Check it yourself.** All the code is in [the SEO Audit repo](https://github.com/houtini-ai/seo-audit). [Socket](https://socket.dev/npm/package/@houtini/seo-audit-console) scans each npm release, [CodeQL](https://github.com/houtini-ai/seo-audit/actions/workflows/github-code-scanning/codeql) scans the code, and [SECURITY.md](https://github.com/houtini-ai/seo-audit/blob/master/SECURITY.md) says what we have tested, what we found and what is still a risk.
+
+**To remove it,** remove the plugin in Claude and delete the data folder. Then delete the service account in Google Cloud, so that its key stops working.
 
 ## What it sends, and where
 
